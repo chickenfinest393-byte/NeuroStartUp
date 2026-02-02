@@ -1,0 +1,3 @@
+[submodule "git-2-fork"]
+	path = git-2-fork
+	url = git@github.com:chickenfinest393-byte/git-2-fork.git
